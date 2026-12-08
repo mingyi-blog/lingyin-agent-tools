@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "mingyi-blog"
+  ],
+  "name": "lingyin-voice",
+  "description": "灵音·实时语音决策引擎：合规话轮判断、拒绝即停、中文话轮信号，卖决策不卖分钟"
+}
