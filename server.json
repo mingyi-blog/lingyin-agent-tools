@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.mingyi-blog/lingyin-voice",
+  "description": "灵音·实时语音决策引擎：合规话轮判断、拒绝即停、中文话轮信号",
+  "version": "1.3.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://a2fd9b7d1b56413d5.app.workbuddy.host/mcp"
+    }
+  ],
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/mingyi-blog/lingyin-agent-tools"
+  }
+}
