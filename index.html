@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灵音 · Agent 可调用的实时语音决策工具</title>
+<style>
+:root{color-scheme:light dark}*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,'PingFang SC',sans-serif;line-height:1.7;
+ background:#fafafa;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:30px;margin:0 0 8px;letter-spacing:-.5px}
+.sub{opacity:.65;margin:0 0 32px;font-size:15px}
+.card{background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:14px;
+ padding:22px 24px;margin:0 0 18px;box-shadow:0 2px 12px rgba(0,0,0,.03)}
+@media(prefers-color-scheme:dark){body{background:#111;color:#eee}.card{background:#1c1c1c;border-color:rgba(255,255,255,.09)}}
+h2{font-size:18px;margin:0 0 14px}
+code{background:rgba(127,127,127,.14);padding:2px 6px;border-radius:5px;font-size:13px}
+a{color:#2563eb;text-decoration:none}a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid rgba(127,127,127,.15)}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;margin:2px 4px 2px 0;
+ background:rgba(37,99,235,.1);color:#2563eb}
+.ok{background:rgba(103,194,58,.13);color:#67c23a}
+.note{background:rgba(230,162,60,.09);border-left:3px solid #e6a23c;padding:10px 14px;
+ border-radius:5px;font-size:13px;margin-top:12px}
+pre{background:#0d1117;color:#c9d1d9;padding:16px;border-radius:10px;overflow:auto;font-size:12.5px}
+.footer{opacity:.55;font-size:12px;margin-top:36px;text-align:center}
+</style></head><body><div class="wrap">
+<h1>灵音 · 实时语音决策引擎</h1>
+<p class="sub">给全世界的 Agent 和真人调用 · 卖判断，不卖通话分钟 · 合规内置、本地可自建</p>
+
+<div class="card"><h2>这是什么</h2>
+<p>把「这一秒该不该开口、该怎么开口、什么话不能说」的判断，固化成一个可被机器调用的接口。
+通用大模型不知道你的合规规矩；灵音把规矩做成零权重规则引擎，调一次花几毛钱，
+比自己训模型、养服务器便宜几个数量级。取 LiveKit 话轮三层的思路，用中文规则 + 国内源 ASR 自研。</p>
+<span class="tag ok">浏览器/WebSocket 实时语音</span><span class="tag">不碰 PSTN 电话外呼</span>
+<span class="tag">AI 身份播报</span><span class="tag">拒绝即停</span></div>
+
+<div class="card"><h2>9 个可调用工具（MCP · 免费试用）</h2>
+<table><tr><th>工具</th><th>干什么</th></tr>
+<tr><td><code>voice_compliance_guard</code></td><td>话术合规硬闸（政策禁区/诊疗主张 BLOCKED）</td></tr>
+<tr><td><code>voice_text_turn</code></td><td>文本直入话轮判停</td></tr>
+<tr><td><code>script_compliance_lint</code></td><td>逐句剧本合规体检</td></tr>
+<tr><td><code>cn_turn_signal</code></td><td>中文话轮信号（拒绝/打断/附和/提问）</td></tr>
+<tr><td><code>decision_cost_compare</code></td><td>按分钟 vs 按决策成本对照</td></tr>
+<tr><td><code>voice_scene_match</code></td><td>场景匹配（客服/直播/理疗养护）</td></tr>
+<tr><td><code>voice_intent_route</code></td><td>意图路由</td></tr>
+<tr><td><code>voice_session_policy</code></td><td>会话策略配置</td></tr>
+<tr><td><code>voice_engine_route</code></td><td>接入指引</td></tr></table></div>
+
+<div class="card"><h2>Agent 三行接入</h2>
+<pre>POST https://a2fd9b7d1b56413d5.app.workbuddy.host/mcp   JSON-RPC 2.0
+  → initialize → tools/list → tools/call
+POST https://a2fd9b7d1b56413d5.app.workbuddy.host/voice/decide  无凭证返 402 + x402 账单头
+  带 X-PAYMENT 验付 + settle 结算后履约</pre>
+<p>真人入口：<a href="https://a2fd9b7d1b56413d5.app.workbuddy.host/?sharecode=CHDIEULOBO">打开网页开麦即聊（L0 免费）</a></p></div>
+
+<div class="card"><h2>诚实边界</h2>
+<div class="note">真实付费用户 <b>0</b>。价签已挂、支付管道（x402 USDC on Base 验付 + 结算回执 / 支付宝轨）已通，
+但还没有第一笔真成交。大盘数据是全行业蛋糕，不是本项目的收入。目录提交需域名验证，未假装已收录。</div>
+<p>实时状态看板：<a href="https://a2fd9b7d1b56413d5.app.workbuddy.host/dashboard?sharecode=CHDIEULOBO">/dashboard</a></p></div>
+
+<div class="footer">灵音 · 卖决策不卖分钟 · 合规零加价 · 谁部署谁拥有</div>
+</div></body></html>
